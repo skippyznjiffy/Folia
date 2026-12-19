@@ -848,7 +848,7 @@ index 2ca0afce68fb7a41f6af0d4f7fd10a9cdbadce17..db9a4984f09e78db42bf73d6c8610f7d
                      if (e instanceof ReportedException re && re.getCause() instanceof OutOfMemoryError) {
                          throw PacketUtils.makeReportedException(e, (Packet<? extends T>)this.packet, this.listener);
 diff --git a/net/minecraft/server/MinecraftServer.java b/net/minecraft/server/MinecraftServer.java
-index 34ab70c2806800b50bd6f54260c74a9e5a8fdca5..ed9acda2cb42672d9e183dc88c2ad2d7c6991128 100644
+index 6d43d67369dd90cad0ccc9cdde027d3fcdf18bf1..c42288fe2066778a6a321dff0620e01abb3b16a4 100644
 --- a/net/minecraft/server/MinecraftServer.java
 +++ b/net/minecraft/server/MinecraftServer.java
 @@ -1639,6 +1639,7 @@ public abstract class MinecraftServer extends ReentrantBlockableEventLoop<TickTa
@@ -1138,7 +1138,7 @@ index 8fc043ed373ec2eced7bdfe4160bc1ab30efe003..9a45044e5d66891cb736dfad27b8da0b
  
          profiler.pop();
 diff --git a/net/minecraft/server/level/ServerLevel.java b/net/minecraft/server/level/ServerLevel.java
-index 4ad276828e58f5b9d963b7cbd460bc1b7cf0a9c9..e39fa72f143fc12c9ba224ca84f24be1270496fb 100644
+index db314f264c8e87ed0da1fd4b419fdc8f33919ded..6f6c6f493a8d0d3420b19ae11d2fceb41f340344 100644
 --- a/net/minecraft/server/level/ServerLevel.java
 +++ b/net/minecraft/server/level/ServerLevel.java
 @@ -814,6 +814,7 @@ public class ServerLevel extends Level implements WorldGenLevel, ServerEntityGet
@@ -1272,7 +1272,7 @@ index 4ad276828e58f5b9d963b7cbd460bc1b7cf0a9c9..e39fa72f143fc12c9ba224ca84f24be1
      }
  
 diff --git a/net/minecraft/server/players/PlayerList.java b/net/minecraft/server/players/PlayerList.java
-index 918f2c470d9840accbf506da5e18da2196128f1e..dbdad2e737b2c9697ef7ff9056b4b0feb60a1969 100644
+index a9c560b607b02120df4c45fd7978ce1c854744f1..3acaa7da4a25c246247f795c5f30dcda4b76da63 100644
 --- a/net/minecraft/server/players/PlayerList.java
 +++ b/net/minecraft/server/players/PlayerList.java
 @@ -1037,6 +1037,7 @@ public abstract class PlayerList {
